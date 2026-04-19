@@ -20,9 +20,9 @@ A serverless Java application that automatically detects and labels objects in i
 src/
 └── main/java/org/example/
     ├── handler/
-    │   └── ImageHandler.java       # Lambda entry point — handles S3 events
+    │   └── ImageHandler.java       # Lambda entry point  handles S3 events
     └── service/
-        └── RekognitionService.java # Core logic — calls Rekognition, draws boxes, uploads result
+        └── RekognitionService.java # Core logic  calls Rekognition, draws boxes, uploads result
 ```
 
 ---
@@ -53,7 +53,7 @@ mvn clean package
 
 - Runtime: Java 17
 - Handler: `org.example.handler.ImageHandler::handleRequest`
-- Trigger: S3 bucket — Event type: `PUT` / `ObjectCreated`
+- Trigger: S3 bucket  Event type: `PUT` / `ObjectCreated`
 - IAM role needs: `AmazonRekognitionReadOnlyAccess`, `AmazonS3FullAccess`
 
 **4. Upload an image to your S3 bucket and check the `labeled/` folder for the result.**
